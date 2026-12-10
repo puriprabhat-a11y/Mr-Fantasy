@@ -24,6 +24,9 @@
 - [Services & Pricing](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services)
 - [FAQ & Contact](https://puriprabhat-a11y.github.io/Mr-Fantasy/#contact)
 - [Blog](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/)
+- [GEO (Generative Engine Optimization) Guide](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/geo-generative-engine-optimization-guide.html)
+- [Geo-Targeting Playbook: Local SEO, Google Ads & Meta Ads](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/geo-targeting-local-seo-paid-ads-playbook.html)
+- [Gen AI vs Agentic AI for Performance Marketers](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/gen-ai-vs-agentic-ai.html)
 - [LinkedIn](https://www.linkedin.com/in/prabhat-puri-38169168/)
 - [GitHub](https://github.com/puriprabhat-a11y)
 

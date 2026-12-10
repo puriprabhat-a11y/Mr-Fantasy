@@ -12,4 +12,22 @@
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/geo-generative-engine-optimization-guide.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/geo-targeting-local-seo-paid-ads-playbook.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/gen-ai-vs-agentic-ai.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
