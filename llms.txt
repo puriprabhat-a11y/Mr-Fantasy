@@ -1,0 +1,33 @@
+# Prabhat Puri — SEO, AIO/GEO & AI Growth Strategist
+
+> Prabhat Puri is a Delhi-based digital marketer and AI growth strategist with 6+ years of hands-on experience who built and scaled the travel brand Fantasy World Holidays from scratch. He helps businesses grow through SEO, Answer Engine Optimization (AIO/GEO), Google Ads, Meta Ads, CRO, WordPress technical SEO, and custom AI inquiry automation.
+
+## Key Proof & Brand Built From Scratch
+- **Fantasy World Holidays** (https://fantasyworldholidays.com): Built and grown digitally from scratch in the competitive India travel market.
+- **Organic Traffic Growth:** +214% organic sessions in 8 months across 60+ optimised destination and pillar pages.
+- **Search Rankings:** 47 new Page 1 keyword rankings (including honeymoon & family tour packages).
+- **Google Ads ROAS:** 4.2x return on ad spend after campaign restructure and landing page CRO.
+- **Meta Ads Efficiency:** 42% reduction in Cost Per Lead (from INR 420 to INR 244) and +38% landing page conversion rate.
+- **Technical SEO & Core Web Vitals:** Resolved 140+ crawl errors down to under 10 and achieved Core Web Vitals pass across mobile and desktop.
+
+## Core Services
+- [SEO, AIO & GEO Strategy](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Technical SEO audits, keyword & entity architecture, JSON-LD Schema.org, llms.txt, and citation readiness for Google AI Overviews, ChatGPT, Gemini, and Perplexity.
+- [Google Ads Management](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Search, Display, and Performance Max campaigns with GTM conversion tracking and ROAS optimisation.
+- [Meta Ads & Remarketing](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Full-funnel creative and retargeting systems built to reduce CPL and increase qualified WhatsApp/form leads.
+- [Landing Page & CRO](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Conversion copywriting, UX alignment, form optimisation, and speed fixes.
+- [WordPress Technical Fixes](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Elementor, Rank Math, Core Web Vitals, schema markup, and crawl-error cleanup.
+- [AI Inquiry & Lead Agents](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Custom LLM-based inquiry and predictive marketing automation workflows.
+
+## Pages & Links
+- [Home](https://puriprabhat-a11y.github.io/Mr-Fantasy/#home)
+- [About & Case Studies](https://puriprabhat-a11y.github.io/Mr-Fantasy/#about)
+- [Services & Pricing](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services)
+- [FAQ & Contact](https://puriprabhat-a11y.github.io/Mr-Fantasy/#contact)
+- [Blog](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/)
+- [LinkedIn](https://www.linkedin.com/in/prabhat-puri-38169168/)
+- [GitHub](https://github.com/puriprabhat-a11y)
+
+## Contact
+- **Location:** New Delhi, India (Available remotely across India & globally)
+- **Email:** puriprabhat@gmail.com
+- **Phone / WhatsApp:** +91 9999 503 888

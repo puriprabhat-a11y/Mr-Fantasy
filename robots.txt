@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+
+# AI & Answer Engine Crawlers (AIO / GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://puriprabhat-a11y.github.io/Mr-Fantasy/sitemap.xml
