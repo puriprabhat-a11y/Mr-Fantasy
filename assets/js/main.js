@@ -64,6 +64,7 @@ function showPage(pageId, historyMode = 'push') {
 }
 
 (function initRoute() {
+  if (!document.querySelector('.page')) return;
   const initialHash = window.location.hash.replace('#', '').toLowerCase();
   const initialPage = VALID_PAGES.includes(initialHash) ? initialHash : 'home';
   showPage(initialPage, 'replace');

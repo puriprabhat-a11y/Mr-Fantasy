@@ -1,6 +1,6 @@
-# Prabhat Puri — SEO, AIO/GEO & AI Growth Strategist
+# Prabhat Puri — Full Stack Digital Marketer, Growth Architect & Autonomous System Orchestrator
 
-> Prabhat Puri is a Delhi-based digital marketer and AI growth strategist with 6+ years of hands-on experience who built and scaled the travel brand Fantasy World Holidays from scratch. He helps businesses grow through SEO, Answer Engine Optimization (AIO/GEO), Google Ads, Meta Ads, CRO, WordPress technical SEO, and custom AI inquiry automation.
+> Prabhat Puri is a Delhi-based Full Stack Digital Marketer, Growth Architect, and Autonomous System Orchestrator (certified by Shaheed Sukhdev College of Business Studies, University of Delhi) with 6+ years of hands-on experience. He built and scaled Fantasy World Holidays from scratch and helps agencies and business owners build high-converting brands through SEO, AIO/GEO, Google Ads, Meta Ads, CRO, WordPress technical SEO, and autonomous AI inquiry workflows.
 
 ## Key Proof & Brand Built From Scratch
 - **Fantasy World Holidays** (https://fantasyworldholidays.com): Built and grown digitally from scratch in the competitive India travel market.
@@ -17,6 +17,13 @@
 - [Landing Page & CRO](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Conversion copywriting, UX alignment, form optimisation, and speed fixes.
 - [WordPress Technical Fixes](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Elementor, Rank Math, Core Web Vitals, schema markup, and crawl-error cleanup.
 - [AI Inquiry & Lead Agents](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services): Custom LLM-based inquiry and predictive marketing automation workflows.
+
+## Specialized Service Pages & Service Areas
+- [Full-Stack Brand Growth for Owners & Agencies](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/brand-growth-for-owners-agencies.html)
+- [AIO & GEO Consulting](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/aio-geo-consultant.html)
+- [Travel Agency Marketing, SEO & Paid Ads](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/travel-agency-marketing.html)
+- [Delhi-NCR Growth Consultant (New Delhi, Gurugram, Noida)](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/delhi-ncr-growth-consultant.html)
+- **Service Areas:** New Delhi, Gurugram, Noida, Delhi-NCR, Mumbai, Bengaluru, Hyderabad, Pune, Jaipur, India, UAE (Dubai), United Kingdom, United States, Singapore.
 
 ## Pages & Links
 - [Home](https://puriprabhat-a11y.github.io/Mr-Fantasy/#home)
