@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
 <meta name="description" content="Actionable playbooks by Prabhat Puri on Generative Engine Optimization (GEO/AIO), Geo-Targeted Google & Meta Ads, Local SEO, and scaling Fantasy World Holidays from scratch.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="Prabhat Puri">
+<link rel="icon" type="image/svg+xml" href="../assets/images/favicon.svg">
 <link rel="canonical" href="https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/">
 <meta property="og:site_name" content="Prabhat Puri — Growth & AI Blog">
 <meta property="og:title" content="SEO, AIO/GEO & Geo-Targeting Playbooks — Prabhat Puri">
@@ -73,10 +74,10 @@
   --transition: 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 [data-theme="dark"] {
-  --ink: #F0EDE8; --ink-soft: #C8C4BE; --ink-muted: #888480;
-  --bg: #0F0E0C; --bg-2: #1A1916; --bg-3: #232220;
-  --accent: #D4964A; --accent-dark: #F0B060; --accent-light: #3A2A10;
-  --white: #1A1916; --border: rgba(240,237,232,0.08); --border-strong: rgba(240,237,232,0.15);
+  --ink: #F4F1EC; --ink-soft: #C9C4BC; --ink-muted: #8E8981;
+  --bg: #09090B; --bg-2: #111114; --bg-3: #1A1A1F;
+  --accent: #D4964A; --accent-dark: #F2B566; --accent-light: rgba(212, 150, 74, 0.14);
+  --white: #141418; --border: rgba(255,255,255,0.08); --border-strong: rgba(255,255,255,0.16);
 }
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: var(--font-body); background: var(--bg); color: var(--ink); line-height: 1.65; transition: background var(--transition), color var(--transition); }
@@ -115,10 +116,10 @@ nav a:hover, nav a.active { color: var(--ink); }
 .post-card p { font-size: 0.92rem; color: var(--ink-soft); margin-bottom: 1.5rem; }
 .post-meta { display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--ink-muted); }
 .read-more { color: var(--accent); font-weight: 600; }
-.cta-box { background: var(--ink); color: var(--bg); border-radius: 14px; padding: 3rem 2rem; text-align: center; margin-bottom: 4rem; }
-.cta-box h2 { font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.4rem); margin-bottom: 0.75rem; }
-.cta-box p { color: rgba(240,237,232,0.7); max-width: 520px; margin: 0 auto 1.5rem; }
-.btn-accent { display: inline-block; background: var(--accent); color: #fff; padding: 0.8rem 1.75rem; border-radius: var(--radius); font-weight: 600; font-size: 0.9rem; }
+.cta-box { background: linear-gradient(145deg, #121216 0%, #1C1812 100%); color: #F4F1EC; border: 1px solid rgba(212, 150, 74, 0.3); border-radius: 18px; padding: 3rem 2rem; text-align: center; margin-bottom: 4rem; }
+.cta-box h2 { font-family: var(--font-display); font-size: clamp(1.7rem, 3vw, 2.4rem); margin-bottom: 0.75rem; color: #F4F1EC; }
+.cta-box p { color: rgba(240,237,232,0.72); max-width: 520px; margin: 0 auto 1.5rem; }
+.btn-accent { display: inline-block; background: var(--accent); color: #09090B; padding: 0.8rem 1.75rem; border-radius: 10px; font-weight: 600; font-size: 0.9rem; }
 footer { background: var(--bg-2); border-top: 1px solid var(--border); padding: 2.5rem 0; font-size: 0.85rem; color: var(--ink-muted); }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
 @media (max-width: 768px) { .posts-grid { grid-template-columns: 1fr; } nav a:not(.active) { display: none; } }
@@ -207,7 +208,7 @@ function toggleTheme() {
 }
 (function() {
   const saved = localStorage.getItem('theme');
-  if (saved) document.documentElement.dataset.theme = saved;
+  document.documentElement.dataset.theme = saved || 'dark';
 })();
 </script>
 </body>

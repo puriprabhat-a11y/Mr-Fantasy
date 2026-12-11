@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#181612"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)" stroke="#D4964A" stroke-width="2.5"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="26" fill="#F0EDE8" letter-spacing="-1">PP</text>
+  <circle cx="51" cy="13" r="4" fill="#D4964A"/>
+</svg>
