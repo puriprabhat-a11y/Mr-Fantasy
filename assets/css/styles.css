@@ -981,7 +981,7 @@ nav.primary-nav a:hover::after, nav.primary-nav a.active::after { width: 100%; }
 }
 .solutions-links-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 1rem;
 }
 .solution-link-card {

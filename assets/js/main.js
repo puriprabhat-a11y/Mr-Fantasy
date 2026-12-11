@@ -188,7 +188,7 @@ function toggleAIOView(mode, btn) {
     ? [
         ['Schema.org @graph (Person + Service + FAQ)', 'Verified', true],
         ['llms.txt & AI Crawler Permissions', 'Indexed', true],
-        ['Entity-Rich Answer Blocks', 'Cited', true]
+        ['Entity-Rich Answer Blocks', 'Eligible', true]
       ]
     : [
         ['Schema.org @graph (Person + Service + FAQ)', 'Missing', false],
