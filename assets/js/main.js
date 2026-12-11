@@ -249,6 +249,53 @@ function applyROIToContact() {
   }
 }
 
+function openPrefilledAuditContact(target) {
+  showPage('contact');
+  const serviceEl = document.getElementById('contact-service');
+  const msgEl = document.getElementById('contact-msg');
+  if (serviceEl) serviceEl.value = 'Full-Funnel Growth Project';
+  if (msgEl && target) {
+    msgEl.value = `Hi Prabhat, please send my free 3-point SEO, AIO/GEO & Paid Media audit for: ${target}`;
+  }
+}
+
+// HERO INLINE AUDIT CAPTURE
+function handleHeroAuditSubmit(event) {
+  if (event) event.preventDefault();
+  const input = document.getElementById('hero-audit-url');
+  const status = document.getElementById('hero-audit-status');
+  if (!input || !status) return;
+
+  const target = input.value.trim();
+  if (!target) {
+    status.className = 'hero-audit-status show err';
+    status.textContent = 'Enter your website URL or business niche to generate your free audit.';
+    input.focus();
+    return;
+  }
+
+  const serviceEl = document.getElementById('contact-service');
+  const msgEl = document.getElementById('contact-msg');
+  if (serviceEl) serviceEl.value = 'Full-Funnel Growth Project';
+  if (msgEl) {
+    msgEl.value = `Hi Prabhat, please send my free 3-point SEO, AIO/GEO & Paid Media audit for: ${target}`;
+  }
+
+  const waText = encodeURIComponent(`Hi Prabhat, I'd like my free 3-point Growth & AIO Audit for: ${target}`);
+  window.open(`https://wa.me/919999503888?text=${waText}`, '_blank', 'noopener,noreferrer');
+
+  status.className = 'hero-audit-status show';
+  status.innerHTML = '';
+  const msgSpan = document.createElement('span');
+  msgSpan.textContent = `Audit request ready for "${target}". Prefer email?`;
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.textContent = 'Open Contact Form →';
+  btn.onclick = () => openPrefilledAuditContact(target);
+  status.append(msgSpan, btn);
+  showToast('Free audit brief opened in WhatsApp');
+}
+
 // CONTACT FORM: VALIDATION + WHATSAPP + EMAIL + CLIPBOARD COPY
 function getFormPayload() {
   const name = document.getElementById('contact-name').value.trim();
@@ -409,6 +456,27 @@ window.addEventListener('pointermove', (e) => {
     card.addEventListener('pointerleave', () => { card.style.transform = ''; });
   });
 })();
+
+// CERTIFICATE LIGHTBOX MODAL
+function openCertModal() {
+  const modal = document.getElementById('certModal');
+  if (!modal) return;
+  modal.classList.add('open');
+  modal.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('nav-open');
+}
+
+function closeCertModal() {
+  const modal = document.getElementById('certModal');
+  if (!modal) return;
+  modal.classList.remove('open');
+  modal.setAttribute('aria-hidden', 'true');
+  document.body.classList.remove('nav-open');
+}
+
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape') closeCertModal();
+});
 
 // INITIALIZE ROI CALC ON LOAD
 document.addEventListener('DOMContentLoaded', () => {
