@@ -7,7 +7,15 @@ safe: true
 
 plugins:
   - jekyll-seo-tag
-  - jekyll-sitemap
+
+exclude:
+  - GEMINI.md
+  - SOUL.md
+  - CLAUDE.md
+  - README.md
+  - agents
+  - Gemfile
+  - Gemfile.lock
 
 sass:
   style: compressed
