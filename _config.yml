@@ -16,6 +16,11 @@ exclude:
   - agents
   - Gemfile
   - Gemfile.lock
+  - vendor
+  - node_modules
+  - .sass-cache
+  - .jekyll-cache
+  - site
 
 sass:
   style: compressed
