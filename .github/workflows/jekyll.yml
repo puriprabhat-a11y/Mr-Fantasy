@@ -25,17 +25,28 @@ jobs:
         id: pages
         uses: actions/configure-pages@v5
 
-      - name: Setup Ruby
-        uses: ruby/setup-ruby@v1
-        with:
-          ruby-version: "3.3"
-          bundler-cache: true
-
-      - name: Build with Jekyll
-        uses: actions/jekyll-build-pages@v1
-        with:
-          source: ./
-          destination: ./site
+      - name: Assemble static site
+        run: |
+          mkdir -p ./site
+          rsync -a \
+            --exclude='.git' \
+            --exclude='.github' \
+            --exclude='site' \
+            --exclude='_config.yml' \
+            --exclude='_layouts' \
+            --exclude='Gemfile' \
+            --exclude='Gemfile.lock' \
+            --exclude='GEMINI.md' \
+            --exclude='SOUL.md' \
+            --exclude='CLAUDE.md' \
+            --exclude='README.md' \
+            --exclude='agents' \
+            ./ ./site/
+          touch ./site/.nojekyll
+          test -f ./site/index.html
+          test -f ./site/sitemap.xml
+          test -f ./site/robots.txt
+          python3 -c "import xml.etree.ElementTree as ET; ET.parse('./site/sitemap.xml')"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v4
