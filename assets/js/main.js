@@ -301,9 +301,13 @@ function handleHeroAuditSubmit(event) {
 function getFormPayload() {
   const name = document.getElementById('contact-name').value.trim();
   const email = document.getElementById('contact-email').value.trim();
+  const bizEl = document.getElementById('contact-business');
+  const budgetEl = document.getElementById('contact-budget');
+  const business = bizEl ? bizEl.value.trim() : '';
+  const budget = budgetEl ? budgetEl.value : '';
   const service = document.getElementById('contact-service').value;
   const msg = document.getElementById('contact-msg').value.trim();
-  return { name, email, service, msg };
+  return { name, email, business, budget, service, msg };
 }
 
 function showFormFeedback(text, type) {
@@ -330,6 +334,8 @@ function handleWhatsAppSubmit() {
   if (!validateForm(p)) return;
   const lines = [
     `Hi Prabhat, I'm ${p.name} (${p.email}).`,
+    p.business ? `Business / Site: ${p.business}` : '',
+    p.budget ? `Monthly Budget: ${p.budget}` : '',
     p.service ? `Service needed: ${p.service}` : '',
     p.msg ? `Project details: ${p.msg}` : 'I would like to discuss a growth project.'
   ].filter(Boolean).join('\n');
@@ -341,7 +347,9 @@ function handleEmailSubmit() {
   const p = getFormPayload();
   if (!validateForm(p)) return;
   const subject = encodeURIComponent('Growth Project Inquiry' + (p.service ? ' — ' + p.service : ''));
-  const body = encodeURIComponent(`Name: ${p.name}\nEmail: ${p.email}\nService: ${p.service || 'Not specified'}\n\nProject Details:\n${p.msg || 'Looking to discuss growth strategy.'}`);
+  const body = encodeURIComponent(
+    `Name: ${p.name}\nEmail: ${p.email}\nBusiness / Site: ${p.business || 'Not specified'}\nMonthly Budget: ${p.budget || 'Not specified'}\nService: ${p.service || 'Not specified'}\n\nProject Details:\n${p.msg || 'Looking to discuss growth strategy.'}`
+  );
   showFormFeedback('Opening your email client... (or use WhatsApp / Copy Brief if no mail app is configured).', 'success');
   window.location.href = `mailto:puriprabhat@gmail.com?subject=${subject}&body=${body}`;
 }
@@ -352,6 +360,8 @@ async function handleCopyBrief() {
     `To: puriprabhat@gmail.com`,
     `Name: ${p.name || 'Not provided'}`,
     `Email: ${p.email || 'Not provided'}`,
+    `Business / Site: ${p.business || 'Not provided'}`,
+    `Monthly Budget: ${p.budget || 'Not specified'}`,
     `Service: ${p.service || 'Not specified'}`,
     `Details: ${p.msg || 'N/A'}`
   ].join('\n');
@@ -362,6 +372,17 @@ async function handleCopyBrief() {
   } catch {
     showFormFeedback('Could not access clipboard automatically—please use WhatsApp or Email above.', 'error');
   }
+}
+
+function requestGrowthChecklist() {
+  showPage('contact');
+  const serviceEl = document.getElementById('contact-service');
+  const msgEl = document.getElementById('contact-msg');
+  if (serviceEl) serviceEl.value = 'SEO, AIO & GEO Strategy';
+  if (msgEl) {
+    msgEl.value = 'Hi Prabhat, please send me the free Travel & Lead-Gen SEO + Paid Ads Checklist.';
+  }
+  showToast('Checklist request pre-filled — send via WhatsApp or Email');
 }
 
 // SCROLL REVEAL & SPATIAL HUD TELEMETRY

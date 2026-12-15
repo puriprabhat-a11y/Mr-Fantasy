@@ -1213,6 +1213,23 @@ footer {
 .spatial-hud-label { font-weight: 600; color: var(--ink); letter-spacing: 0.06em; text-transform: uppercase; }
 .spatial-hud-coords { font-variant-numeric: tabular-nums; color: var(--accent); font-weight: 600; }
 
+.hero-secondary-actions {
+  display: flex; align-items: center; gap: 0.65rem; flex-wrap: wrap; margin-top: 0.75rem;
+}
+.sticky-wa-btn {
+  position: fixed; left: 1.25rem; bottom: 1.25rem; z-index: 85;
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  padding: 0.65rem 1.05rem; border-radius: 999px;
+  background: #1FA855; color: #FFFFFF; font-size: 0.8rem; font-weight: 600;
+  box-shadow: 0 10px 26px rgba(31, 168, 85, 0.35);
+  transition: transform var(--spring), background var(--transition);
+}
+.sticky-wa-btn:hover { background: #198F47; transform: translateY(-2px); color: #FFFFFF; }
+.sticky-wa-btn svg { width: 16px; height: 16px; fill: currentColor; flex-shrink: 0; }
+@media (max-width: 560px) {
+  .sticky-wa-btn { left: 1rem; bottom: 1rem; padding: 0.6rem 0.95rem; font-size: 0.78rem; }
+}
+
 .section-header { margin-bottom: 2.5rem; }
 .section-header h2 { margin-bottom: 0.6rem; }
 .section-header p { color: var(--ink-muted); max-width: 560px; }
