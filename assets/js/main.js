@@ -81,6 +81,9 @@ function toggleTheme() {
   html.dataset.theme = html.dataset.theme === 'dark' ? 'light' : 'dark';
   localStorage.setItem('theme', html.dataset.theme);
   if (window.__sync3DTheme) window.__sync3DTheme();
+  if (typeof toggleSEOView === 'function' && typeof dashboardState !== 'undefined') {
+    toggleSEOView(dashboardState.seoMode);
+  }
 }
 (function initTheme() {
   const saved = localStorage.getItem('theme');
@@ -428,7 +431,8 @@ function renderSEOChart(data, mode, animate) {
   });
 
   const { line, area } = buildSmoothSvgPath(points);
-  const strokeColor = mode === 'after' ? '#10B981' : '#E06B6B';
+  const isLight = document.documentElement.dataset.theme === 'light';
+  const strokeColor = mode === 'after' ? (isLight ? '#0891B2' : '#00F0FF') : '#E06B6B';
   const gradStops = svg.querySelectorAll('#seoAreaGrad stop');
   if (gradStops.length >= 2) {
     gradStops[0].setAttribute('stop-color', strokeColor);
@@ -478,7 +482,7 @@ function toggleSEOView(mode, btn) {
   const deltaEl = document.getElementById('seo-chart-delta');
   if (deltaEl) {
     deltaEl.textContent = seoData.chartDelta || '';
-    deltaEl.style.color = dashboardState.seoMode === 'after' ? 'var(--emerald-mint)' : '#E06B6B';
+    deltaEl.style.color = dashboardState.seoMode === 'after' ? 'var(--cyber-cyan)' : '#E06B6B';
   }
 
   setMetricValue(document.getElementById('seo-sessions-val'), seoData.organicSessionsDelta, animate);
@@ -1086,7 +1090,7 @@ function hydrateAllDashboards(animateVisible = false) {
   const seoDelta = document.getElementById('seo-chart-delta');
   if (seoDelta) {
     seoDelta.textContent = seoData.chartDelta || '';
-    seoDelta.style.color = dashboardState.seoMode === 'after' ? 'var(--emerald-mint)' : '#E06B6B';
+    seoDelta.style.color = dashboardState.seoMode === 'after' ? 'var(--cyber-cyan)' : '#E06B6B';
   }
   setMetricValue(document.getElementById('seo-sessions-val'), seoData.organicSessionsDelta, animateSeo);
   setMetricValue(document.getElementById('seo-keywords-val'), seoData.pageOneKeywords, animateSeo);
@@ -1194,10 +1198,11 @@ function launch3DScene() {
     const isDark = document.documentElement.dataset.theme !== 'light';
     return {
       isDark,
-      accent: isDark ? 0xD4964A : 0xC8893A,
-      muted: isDark ? 0x5C5852 : 0xB8B0A4,
-      accentCss: isDark ? '#D4964A' : '#C8893A',
-      inkCss: isDark ? 'rgba(240,237,232,0.34)' : 'rgba(20,18,15,0.24)'
+      accent: isDark ? 0xF59E0B : 0xD97706,
+      cyan: isDark ? 0x00F0FF : 0x0891B2,
+      muted: isDark ? 0x334155 : 0x94A3B8,
+      accentCss: isDark ? '#F59E0B' : '#D97706',
+      inkCss: isDark ? 'rgba(0, 240, 255, 0.34)' : 'rgba(15, 23, 42, 0.24)'
     };
   }
 
@@ -1349,6 +1354,7 @@ function launch3DScene() {
       keyLight.color.setHex(p.accent);
       pMat.color.setHex(p.accent); pMat.opacity = p.isDark ? 0.5 : 0.38;
       rings.forEach(r => { r.mat.color.setHex(p.muted); r.nodeMat.color.setHex(p.accent); });
+      if (dashboardState) toggleSEOView(dashboardState.seoMode);
     };
 
     window.addEventListener('resize', () => {
