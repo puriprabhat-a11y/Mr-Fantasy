@@ -264,8 +264,24 @@
   <div class="hero">
     <div class="hero-content">
       <div class="hero-eyebrow reveal">
-        <div class="eyebrow-dot"></div>
+        <div class="eyebrow-dot emerald-pulse-dot"></div>
         <span class="label-muted">Full Stack Digital Marketer · Growth Architect &amp; Autonomous System Orchestrator</span>
+      </div>
+      <div class="live-telemetry-bar reveal" aria-label="Live system telemetry status">
+        <span class="live-badge-emerald" title="Asynchronous metrics.json pipeline">
+          <span class="emerald-pulse-dot"></span>
+          <span>Last Audit Sync: <strong data-live-sync>Live</strong></span>
+          <span class="live-ts mono" data-live-timestamp>--:-- IST</span>
+        </span>
+        <button type="button" class="live-badge-emerald live-badge-btn" onclick="openSchemaInspector('llms')" title="Inspect live llms.txt and JSON-LD Schema">
+          <span class="emerald-pulse-dot"></span>
+          <span>llms.txt: <strong data-live-llms>Active</strong></span>
+          <span class="live-inspect-tag">Inspect ↗</span>
+        </button>
+        <button type="button" class="live-badge-emerald live-badge-btn" onclick="openSchemaInspector('jsonld')" title="Inspect Schema.org @graph structured data">
+          <span class="emerald-pulse-dot"></span>
+          <span>Indexing Engine: <strong data-live-indexing>Operational</strong></span>
+        </button>
       </div>
       <h1 class="hero-headline reveal reveal-delay-1">Build Brands<br><em>That Convert.</em></h1>
       <p class="body-lg hero-sub reveal reveal-delay-2">I'm Prabhat Puri — I help <strong>agencies and business owners</strong> build high-converting brands through technical SEO, AIO/GEO, Google &amp; Meta Ads, landing page CRO, and AI workflow automation.</p>
@@ -330,14 +346,14 @@
                   <div class="hero-card-title">Full Stack Growth Architect · Autonomous System Orchestrator</div>
                 </div>
               </div>
-              <span class="hero-live-pill">Delhi · Global</span>
+              <span class="hero-live-pill"><span class="emerald-pulse-dot"></span><span data-hero-location>Delhi · Global</span></span>
             </div>
             <div class="hero-card-body">
-              <div class="metric-row" data-group="seo"><span class="metric-label">Technical SEO &amp; Entities</span><span class="metric-val metric-up mono">Schema @graph</span></div>
-              <div class="metric-row" data-group="seo"><span class="metric-label">AI Search Readiness</span><span class="metric-val metric-up mono">llms.txt + FAQ</span></div>
-              <div class="metric-row" data-group="ads"><span class="metric-label">Google Search &amp; PMax</span><span class="metric-val metric-up mono">GTM Tracked</span></div>
-              <div class="metric-row" data-group="ads"><span class="metric-label">Meta &amp; Landing CRO</span><span class="metric-val metric-up mono">Lead Funnels</span></div>
-              <div class="metric-row" data-group="seo"><span class="metric-label">Featured Case Study</span><span class="metric-val mono">FWH (.in) →</span></div>
+              <div class="metric-row" data-group="seo"><span class="metric-label" data-hero-label="seoEntities">Technical SEO &amp; Entities</span><span class="metric-val metric-up mono" data-hero-val="seoEntities">--</span></div>
+              <div class="metric-row" data-group="seo"><span class="metric-label" data-hero-label="aiReadiness">AI Search Readiness</span><button type="button" class="metric-val metric-up mono metric-link-btn" data-hero-val="aiReadiness" onclick="openSchemaInspector('llms')">--</button></div>
+              <div class="metric-row" data-group="ads"><span class="metric-label" data-hero-label="paidSearch">Google Search &amp; PMax</span><span class="metric-val metric-up mono" data-hero-val="paidSearch">--</span></div>
+              <div class="metric-row" data-group="ads"><span class="metric-label" data-hero-label="paidSocial">Meta &amp; Landing CRO</span><span class="metric-val metric-up mono" data-hero-val="paidSocial">--</span></div>
+              <div class="metric-row" data-group="seo"><span class="metric-label" data-hero-label="caseStudy">Featured Case Study</span><span class="metric-val mono" data-hero-val="caseStudy">--</span></div>
 
               <div class="hero-sparkline">
                 <div class="hero-sparkline-meta">
@@ -347,13 +363,13 @@
                 <svg width="118" height="36" viewBox="0 0 118 36" fill="none" aria-hidden="true">
                   <defs>
                     <linearGradient id="sparkGrad" x1="0" y1="0" x2="0" y2="36" gradientUnits="userSpaceOnUse">
-                      <stop offset="0%" stop-color="#D4964A" stop-opacity="0.42"/>
-                      <stop offset="100%" stop-color="#D4964A" stop-opacity="0"/>
+                      <stop offset="0%" stop-color="#10B981" stop-opacity="0.35"/>
+                      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
                     </linearGradient>
                   </defs>
-                  <path d="M2 31 C 18 29, 26 24, 42 23 C 58 22, 68 15, 84 12 C 98 9, 106 5, 116 3 L 116 35 L 2 35 Z" fill="url(#sparkGrad)"/>
-                  <path d="M2 31 C 18 29, 26 24, 42 23 C 58 22, 68 15, 84 12 C 98 9, 106 5, 116 3" stroke="#D4964A" stroke-width="2.2" stroke-linecap="round"/>
-                  <circle cx="116" cy="3" r="3" fill="#38D389"/>
+                  <path id="hero-spark-area" class="svg-area-reveal" d="M2 31 C 18 29, 26 24, 42 23 C 58 22, 68 15, 84 12 C 98 9, 106 5, 116 3 L 116 35 L 2 35 Z" fill="url(#sparkGrad)"/>
+                  <path id="hero-spark-line" data-svg-draw d="M2 31 C 18 29, 26 24, 42 23 C 58 22, 68 15, 84 12 C 98 9, 106 5, 116 3" stroke="#D4964A" stroke-width="2.2" stroke-linecap="round"/>
+                  <circle cx="116" cy="3" r="3" fill="#10B981"/>
                 </svg>
               </div>
             </div>
@@ -399,18 +415,151 @@
   </div>
 
   <!-- INTERACTIVE BENTO PLAYGROUND (LANDIO SIGNATURE) -->
-  <section>
+  <section id="growth-telemetry-stack">
     <div class="container">
       <div class="section-header-split">
         <div>
-          <p class="label" style="margin-bottom:0.45rem;">Interactive Growth Stack</p>
+          <p class="label" style="margin-bottom:0.45rem;">Interactive Growth Stack · Decoupled Telemetry</p>
           <h2 class="display">Test the Systems Behind the Results</h2>
-          <p style="color:var(--ink-muted);max-width:560px;margin-top:0.5rem;">Don't take slides at face value—interact with the exact AI qualification, AIO/GEO readiness, and paid-media ROI systems I deploy.</p>
+          <p style="color:var(--ink-muted);max-width:580px;margin-top:0.5rem;">Real-time dashboard widgets hydrated asynchronously from <code class="mono">metrics.json</code>—toggle before vs. after optimization states or inspect the live <code class="mono">llms.txt</code> and Schema.org <code class="mono">@graph</code>.</p>
         </div>
-        <button class="btn btn-outline" onclick="showPage('services')">Full Services &amp; Pricing →</button>
+        <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+          <button type="button" class="btn btn-outline btn-sm" onclick="openSchemaInspector('jsonld')">Inspect Schema &amp; llms.txt ↗</button>
+          <button class="btn btn-outline" onclick="showPage('services')">Full Services &amp; Pricing →</button>
+        </div>
       </div>
 
       <div class="bento-grid">
+        <!-- BENTO 0A: SEO & SEARCH CONSOLE BEFORE / AFTER -->
+        <div class="bento-card bento-span-7 tilt-3d" id="seo-module-card">
+          <div>
+            <div class="bento-head">
+              <div>
+                <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+                  <span class="badge">GSC + GA4 Telemetry</span>
+                  <span class="live-pill-mini"><span class="emerald-pulse-dot"></span><span data-seo-state-label>Post-Optimization</span></span>
+                </div>
+                <h3>SEO &amp; Search Console Trajectory</h3>
+              </div>
+              <div class="aio-switch seo-switch" role="group" aria-label="Toggle SEO before and after optimization">
+                <button type="button" onclick="toggleSEOView('before', this)">Before</button>
+                <button type="button" class="active" onclick="toggleSEOView('after', this)">After</button>
+              </div>
+            </div>
+            <p class="bento-desc" data-seo-source>Google Search Console &amp; GA4 Sprint Telemetry (FWH 8-Month Benchmark)</p>
+          </div>
+
+          <div class="seo-kpi-strip">
+            <div class="ads-stat-box">
+              <div class="ads-stat-num mono" id="seo-sessions-val" data-countup>--</div>
+              <div class="ads-stat-label">Organic Sessions (GA4)</div>
+            </div>
+            <div class="ads-stat-box">
+              <div class="ads-stat-num mono" id="seo-keywords-val" data-countup>--</div>
+              <div class="ads-stat-label">Page 1 Keywords (GSC)</div>
+            </div>
+            <div class="ads-stat-box">
+              <div class="ads-stat-num mono" id="seo-hubs-val" data-countup>--</div>
+              <div class="ads-stat-label">Indexed Topic Hubs</div>
+            </div>
+            <div class="ads-stat-box">
+              <div class="ads-stat-num mono" id="seo-crawl-val" data-countup>--</div>
+              <div class="ads-stat-label">Crawl Hygiene</div>
+            </div>
+          </div>
+
+          <div class="case-chart-box telemetry-chart-box">
+            <div class="case-chart-head">
+              <span id="seo-chart-title">GSC &amp; GA4 Organic Growth Curve</span>
+              <strong id="seo-chart-delta">--</strong>
+            </div>
+            <svg id="seo-svg-chart" viewBox="0 0 420 112" width="100%" height="112" fill="none" role="img" aria-label="SEO organic visibility trajectory chart">
+              <defs>
+                <linearGradient id="seoAreaGrad" x1="0" y1="0" x2="0" y2="112" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#10B981" stop-opacity="0.34"/>
+                  <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g class="svg-grid-lines" stroke-width="1">
+                <line x1="16" y1="20" x2="404" y2="20"/>
+                <line x1="16" y1="52" x2="404" y2="52"/>
+                <line x1="16" y1="84" x2="404" y2="84"/>
+              </g>
+              <path id="seo-chart-area" class="svg-area-reveal" d="" fill="url(#seoAreaGrad)"/>
+              <path id="seo-chart-line" data-svg-draw d="" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <g id="seo-chart-dots"></g>
+              <g id="seo-chart-labels" class="svg-axis-labels"></g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- BENTO 0B: PAGESPEED & CORE WEB VITALS BEFORE / AFTER -->
+        <div class="bento-card bento-span-5 tilt-3d" id="psi-module-card">
+          <div>
+            <div class="bento-head">
+              <div>
+                <div style="display:flex;align-items:center;gap:0.5rem;flex-wrap:wrap;">
+                  <span class="badge">Lighthouse · Core Web Vitals</span>
+                  <span class="live-pill-mini"><span class="emerald-pulse-dot"></span><span data-psi-state-label>95+ Target</span></span>
+                </div>
+                <h3>PageSpeed Insights Audit</h3>
+              </div>
+              <div class="aio-switch psi-switch" role="group" aria-label="Toggle PageSpeed before and after optimization">
+                <button type="button" onclick="togglePSIView('before', this)">Before</button>
+                <button type="button" class="active" onclick="togglePSIView('after', this)">After</button>
+              </div>
+            </div>
+            <p class="bento-desc" data-psi-source>PageSpeed Insights (Lighthouse Mobile &amp; Desktop Core Web Vitals)</p>
+          </div>
+
+          <div class="psi-gauges-row">
+            <div class="psi-gauge-card">
+              <svg class="psi-ring" viewBox="0 0 88 88" width="88" height="88" aria-hidden="true">
+                <circle class="psi-ring-track" cx="44" cy="44" r="36" stroke-width="6" fill="none"/>
+                <circle id="psi-mobile-arc" class="psi-ring-fill" data-svg-draw cx="44" cy="44" r="36" stroke-width="6" fill="none" stroke-linecap="round" transform="rotate(-90 44 44)"/>
+              </svg>
+              <div class="psi-gauge-center">
+                <span class="psi-score mono" id="psi-mobile-score" data-countup>--</span>
+              </div>
+              <div class="psi-gauge-label">Mobile PSI</div>
+            </div>
+
+            <div class="psi-gauge-card">
+              <svg class="psi-ring" viewBox="0 0 88 88" width="88" height="88" aria-hidden="true">
+                <circle class="psi-ring-track" cx="44" cy="44" r="36" stroke-width="6" fill="none"/>
+                <circle id="psi-desktop-arc" class="psi-ring-fill" data-svg-draw cx="44" cy="44" r="36" stroke-width="6" fill="none" stroke-linecap="round" transform="rotate(-90 44 44)"/>
+              </svg>
+              <div class="psi-gauge-center">
+                <span class="psi-score mono" id="psi-desktop-score" data-countup>--</span>
+              </div>
+              <div class="psi-gauge-label">Desktop PSI</div>
+            </div>
+          </div>
+
+          <div class="psi-vitals-grid">
+            <div class="psi-vital-item">
+              <span class="psi-vital-key">LCP</span>
+              <strong class="mono" id="psi-lcp-val">--</strong>
+              <span class="psi-vital-tag" id="psi-lcp-status">--</span>
+            </div>
+            <div class="psi-vital-item">
+              <span class="psi-vital-key">INP</span>
+              <strong class="mono" id="psi-inp-val">--</strong>
+              <span class="psi-vital-tag" id="psi-inp-status">--</span>
+            </div>
+            <div class="psi-vital-item">
+              <span class="psi-vital-key">CLS</span>
+              <strong class="mono" id="psi-cls-val">--</strong>
+              <span class="psi-vital-tag" id="psi-cls-status">--</span>
+            </div>
+            <div class="psi-vital-item">
+              <span class="psi-vital-key">TTFB</span>
+              <strong class="mono" id="psi-ttfb-val">--</strong>
+              <span class="psi-vital-tag" id="psi-ttfb-status">--</span>
+            </div>
+          </div>
+        </div>
+
         <!-- BENTO 1: AI INQUIRY AGENT PROTOTYPE -->
         <div class="bento-card bento-span-7 tilt-3d">
           <div>
@@ -432,16 +581,16 @@
           <div class="ai-terminal">
             <div class="ai-terminal-bar">
               <span>prototype://lead-qualifier-demo</span>
-              <span class="ai-status-pill">● Simulation Mode</span>
+              <span class="ai-status-pill"><span class="emerald-pulse-dot"></span>Simulation Mode</span>
             </div>
-            <div class="ai-terminal-row"><span class="ai-key">INBOUND:</span><span id="ai-sim-input">"Need a 5N/6D Kashmir honeymoon package from Delhi in May, budget ~₹65K."</span></div>
-            <div class="ai-terminal-row"><span class="ai-key">INTENT:</span><span id="ai-sim-intent">High-Intent Honeymoon Lead · May Departure · Ex-Delhi</span></div>
-            <div class="ai-terminal-row"><span class="ai-key">ACTION:</span><span id="ai-sim-action">Matched 3 Kashmir itineraries, captured dates &amp; routed summary to WhatsApp CRM in 1.4s.</span></div>
+            <div class="ai-terminal-row"><span class="ai-key">INBOUND:</span><span id="ai-sim-input">Loading scenario...</span></div>
+            <div class="ai-terminal-row"><span class="ai-key">INTENT:</span><span id="ai-sim-intent">--</span></div>
+            <div class="ai-terminal-row"><span class="ai-key">ACTION:</span><span id="ai-sim-action">--</span></div>
             <div class="ai-score-bar">
               <span class="mono" style="font-size:0.74rem;color:rgba(240,237,232,0.65);">LEAD SCORE</span>
-              <div class="ai-meter"><div class="ai-meter-fill" id="ai-sim-meter" style="width:94%;"></div></div>
-              <strong class="mono" id="ai-sim-score" style="color:var(--green);">94/100</strong>
-              <span class="badge" id="ai-sim-route" style="font-size:0.68rem;">WhatsApp Priority Queue</span>
+              <div class="ai-meter"><div class="ai-meter-fill" id="ai-sim-meter" style="width:0%;"></div></div>
+              <strong class="mono" id="ai-sim-score" style="color:var(--emerald-mint);">--</strong>
+              <span class="badge" id="ai-sim-route" style="font-size:0.68rem;">--</span>
             </div>
           </div>
           <div style="margin-top:0.85rem;"><a href="services/ai-inquiry-agents.html" style="font-size:0.82rem;font-weight:600;color:var(--accent);">Explore AI Inquiry Agents &amp; Live Workflow Walkthrough →</a></div>
@@ -455,17 +604,17 @@
                 <span class="badge">Search + LLMs</span>
                 <h3>AIO / GEO Citation Readiness</h3>
               </div>
-              <div class="aio-switch" role="group" aria-label="Toggle AIO comparison">
-                <button class="active" onclick="toggleAIOView('after', this)">With AIO</button>
-                <button onclick="toggleAIOView('before', this)">Without</button>
+              <div class="aio-switch aio-mode-switch" role="group" aria-label="Toggle AIO comparison">
+                <button type="button" onclick="toggleAIOView('before', this)">Without</button>
+                <button type="button" class="active" onclick="toggleAIOView('after', this)">With AIO</button>
               </div>
             </div>
             <p class="bento-desc">How clean entities and structured data improve your site's citation eligibility in AI Overviews, ChatGPT, Gemini &amp; Perplexity—with zero fake ranking guarantees.</p>
           </div>
-          <div class="aio-checklist" id="aio-checklist">
-            <div class="aio-check-item"><span>Schema.org @graph (Person + Service + FAQ)</span><span class="aio-check-badge aio-pass">Verified</span></div>
-            <div class="aio-check-item"><span>llms.txt &amp; AI Crawler Permissions</span><span class="aio-check-badge aio-pass">Indexed</span></div>
-            <div class="aio-check-item"><span>Entity-Rich Answer Blocks</span><span class="aio-check-badge aio-pass">Eligible</span></div>
+          <div class="aio-checklist" id="aio-checklist"></div>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-top:0.4rem;border-top:1px solid var(--border);">
+            <span class="live-pill-mini"><span class="emerald-pulse-dot"></span>Live DOM &amp; Feed</span>
+            <button type="button" class="btn btn-outline btn-sm" onclick="openSchemaInspector('llms')">Inspect llms.txt &amp; JSON-LD ↗</button>
           </div>
         </div>
 
@@ -478,17 +627,17 @@
                 <h3>90-Day Paid Ads Sprint</h3>
               </div>
               <div class="aio-switch ads-switch" role="group" aria-label="Toggle before and after ads performance">
-                <button class="active" onclick="toggleAdsView('after', this)">After</button>
-                <button onclick="toggleAdsView('before', this)">Before</button>
+                <button type="button" onclick="toggleAdsView('before', this)">Before</button>
+                <button type="button" class="active" onclick="toggleAdsView('after', this)">After</button>
               </div>
             </div>
             <p class="bento-desc">90-day client sprint figures from <strong>Fantasy World Holidays (.in)</strong> — ROAS reconciled via Google Ads + CRM offline bookings; CPL &amp; CVR via Meta Ads Manager + GTM.</p>
           </div>
           <div class="ads-compare">
-            <div class="ads-stat-box"><div class="ads-stat-num mono" id="ads-roas">4.2×</div><div class="ads-stat-label">Google Ads ROAS</div></div>
-            <div class="ads-stat-box"><div class="ads-stat-num mono" id="ads-cpl">₹244</div><div class="ads-stat-label">Meta Cost Per Lead</div></div>
-            <div class="ads-stat-box"><div class="ads-stat-num mono" id="ads-cvr">2.9%</div><div class="ads-stat-label">Landing Page CVR</div></div>
-            <div class="ads-stat-box"><div class="ads-stat-num mono" id="ads-qual">+55%</div><div class="ads-stat-label">Qualified Lead Share</div></div>
+            <div class="ads-stat-box"><div class="ads-stat-num mono" id="ads-roas" data-countup>--</div><div class="ads-stat-label">Google Ads ROAS</div></div>
+            <div class="ads-stat-box"><div class="ads-stat-num mono" id="ads-cpl" data-countup>--</div><div class="ads-stat-label">Meta Cost Per Lead</div></div>
+            <div class="ads-stat-box"><div class="ads-stat-num mono" id="ads-cvr" data-countup>--</div><div class="ads-stat-label">Landing Page CVR</div></div>
+            <div class="ads-stat-box"><div class="ads-stat-num mono" id="ads-qual" data-countup>--</div><div class="ads-stat-label">Qualified Lead Share</div></div>
           </div>
         </div>
 
@@ -515,10 +664,10 @@
               </div>
             </div>
             <div class="roi-output">
-              <div class="roi-output-row"><span class="body-sm" style="color:var(--ink-muted);">Current Leads</span><strong class="mono" id="roi-current-leads">238 leads/mo</strong></div>
-              <div class="roi-output-row"><span class="body-sm" style="color:var(--ink-muted);">Target CPL (-35%)</span><strong class="mono" id="roi-target-cpl">₹273 (-35%)</strong></div>
-              <div class="roi-output-row"><span class="body-sm" style="color:var(--ink-muted);">Projected Volume</span><span class="roi-output-val mono" id="roi-projected-leads">366 leads/mo</span></div>
-              <div class="roi-output-row"><span class="body-sm" style="color:var(--ink-muted);">Net Upside</span><strong style="color:var(--accent);" class="mono" id="roi-extra-leads">+128 qualified leads</strong></div>
+              <div class="roi-output-row"><span class="body-sm" style="color:var(--ink-muted);">Current Leads</span><strong class="mono" id="roi-current-leads">--</strong></div>
+              <div class="roi-output-row"><span class="body-sm" style="color:var(--ink-muted);">Target CPL (-35%)</span><strong class="mono" id="roi-target-cpl">--</strong></div>
+              <div class="roi-output-row"><span class="body-sm" style="color:var(--ink-muted);">Projected Volume</span><span class="roi-output-val mono" id="roi-projected-leads">--</span></div>
+              <div class="roi-output-row"><span class="body-sm" style="color:var(--ink-muted);">Net Upside</span><strong style="color:var(--accent);" class="mono" id="roi-extra-leads">--</strong></div>
               <button class="btn btn-primary btn-sm" style="width:100%;margin-top:0.75rem;" onclick="applyROIToContact()">Use This Estimate in Strategy Call →</button>
             </div>
           </div>
@@ -567,15 +716,15 @@
                   <stop offset="100%" stop-color="#D4964A" stop-opacity="0"/>
                 </linearGradient>
               </defs>
-              <path d="M4 60 C 48 56, 86 48, 128 42 C 172 36, 212 24, 256 15 C 282 10, 300 7, 316 4 L 316 66 L 4 66 Z" fill="url(#cs1Grad)"/>
-              <path d="M4 60 C 48 56, 86 48, 128 42 C 172 36, 212 24, 256 15 C 282 10, 300 7, 316 4" stroke="#D4964A" stroke-width="2.4" stroke-linecap="round"/>
-              <circle cx="316" cy="4" r="3.5" fill="#38D389"/>
+              <path class="svg-area-reveal" d="M4 60 C 48 56, 86 48, 128 42 C 172 36, 212 24, 256 15 C 282 10, 300 7, 316 4 L 316 66 L 4 66 Z" fill="url(#cs1Grad)"/>
+              <path data-svg-draw d="M4 60 C 48 56, 86 48, 128 42 C 172 36, 212 24, 256 15 C 282 10, 300 7, 316 4" stroke="#D4964A" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="316" cy="4" r="3.5" fill="#10B981"/>
             </svg>
           </div>
           <div class="case-metrics">
-            <div><div class="case-metric-num">+214%</div><div class="case-metric-label">Organic Sessions (GA4 · 8 mo)</div></div>
-            <div><div class="case-metric-num">47</div><div class="case-metric-label">Page 1 Keywords (GSC)</div></div>
-            <div><div class="case-metric-num">4.2×</div><div class="case-metric-label">Ads ROAS (Google Ads + CRM)</div></div>
+            <div><div class="case-metric-num" data-fwh-metric="organicSessions" data-countup>--</div><div class="case-metric-label">Organic Sessions (GA4 · 8 mo)</div></div>
+            <div><div class="case-metric-num" data-fwh-metric="pageOneKeywords" data-countup>--</div><div class="case-metric-label">Page 1 Keywords (GSC)</div></div>
+            <div><div class="case-metric-num" data-fwh-metric="googleAdsRoas" data-countup>--</div><div class="case-metric-label">Ads ROAS (Google Ads + CRM)</div></div>
           </div>
           <p style="font-size:0.75rem;color:var(--ink-muted);line-height:1.45;">Client campaign reporting (GA4 8-mo organic sprint &amp; Ads + CRM 90-day sprint). Verified GBP &amp; live walkthroughs inside the full case study.</p>
         </div>
@@ -589,19 +738,19 @@
           <div class="case-chart-box">
             <div class="case-chart-head"><span>Meta CPL Reduction Benchmark (FWH 90-Day Sprint)</span><strong>₹420 → ₹244 (-42%)</strong></div>
             <svg viewBox="0 0 320 68" width="100%" height="68" fill="none" aria-hidden="true">
-              <rect x="18" y="10" width="54" height="52" rx="6" fill="rgba(224,107,107,0.32)" stroke="rgba(224,107,107,0.6)"/>
+              <rect class="svg-bar-reveal" x="18" y="10" width="54" height="52" rx="6" fill="rgba(224,107,107,0.32)" stroke="rgba(224,107,107,0.6)"/>
               <text x="45" y="39" text-anchor="middle" fill="#F4F1EC" font-size="11" font-weight="700">₹420</text>
-              <rect x="96" y="22" width="54" height="40" rx="6" fill="rgba(212,150,74,0.32)" stroke="rgba(212,150,74,0.6)"/>
+              <rect class="svg-bar-reveal" x="96" y="22" width="54" height="40" rx="6" fill="rgba(212,150,74,0.32)" stroke="rgba(212,150,74,0.6)"/>
               <text x="123" y="45" text-anchor="middle" fill="#F4F1EC" font-size="11" font-weight="700">₹340</text>
-              <rect x="174" y="30" width="54" height="32" rx="6" fill="rgba(212,150,74,0.45)" stroke="#D4964A"/>
+              <rect class="svg-bar-reveal" x="174" y="30" width="54" height="32" rx="6" fill="rgba(212,150,74,0.45)" stroke="#D4964A"/>
               <text x="201" y="50" text-anchor="middle" fill="#F4F1EC" font-size="11" font-weight="700">₹285</text>
-              <rect x="252" y="36" width="54" height="26" rx="6" fill="rgba(56,211,137,0.34)" stroke="#38D389"/>
+              <rect class="svg-bar-reveal" x="252" y="36" width="54" height="26" rx="6" fill="rgba(16,185,129,0.34)" stroke="#10B981"/>
               <text x="279" y="53" text-anchor="middle" fill="#F4F1EC" font-size="11" font-weight="700">₹244</text>
             </svg>
           </div>
           <div class="case-metrics">
-            <div><div class="case-metric-num">↓42%</div><div class="case-metric-label">Meta CPL (90d)</div></div>
-            <div><div class="case-metric-num">↑38%</div><div class="case-metric-label">LP CVR (2.1→2.9%)</div></div>
+            <div><div class="case-metric-num" data-fwh-metric="metaCplReduction" data-countup>--</div><div class="case-metric-label">Meta CPL (90d)</div></div>
+            <div><div class="case-metric-num" data-fwh-metric="lpCvrLift" data-countup>--</div><div class="case-metric-label">LP CVR (2.1→2.9%)</div></div>
             <div><div class="case-metric-num">1-on-1</div><div class="case-metric-label">Direct Delivery</div></div>
           </div>
           <p style="font-size:0.75rem;color:var(--ink-muted);line-height:1.45;">Available for agency white-label sprints and direct brand-owner retainers across India &amp; remote global markets.</p>
@@ -952,10 +1101,10 @@
           </div>
         </div>
         <div class="case-results">
-          <div><div class="result-num">+214%</div><div class="result-label">Organic Sessions (GA4 · 8 mo)</div></div>
-          <div><div class="result-num">47</div><div class="result-label">Page 1 Keywords (GSC)</div></div>
-          <div><div class="result-num">4.2×</div><div class="result-label">Google Ads ROAS (Ads + CRM)</div></div>
-          <div><div class="result-num">↓42%</div><div class="result-label">Meta CPL (₹420 → ₹244 · Ads Manager)</div></div>
+          <div><div class="result-num" data-fwh-metric="organicSessions" data-countup>--</div><div class="result-label">Organic Sessions (GA4 · 8 mo)</div></div>
+          <div><div class="result-num" data-fwh-metric="pageOneKeywords" data-countup>--</div><div class="result-label">Page 1 Keywords (GSC)</div></div>
+          <div><div class="result-num" data-fwh-metric="googleAdsRoas" data-countup>--</div><div class="result-label">Google Ads ROAS (Ads + CRM)</div></div>
+          <div><div class="result-num" data-fwh-metric="metaCplReduction" data-countup>--</div><div class="result-label">Meta CPL (₹420 → ₹244 · Ads Manager)</div></div>
         </div>
         <div class="case-tools"><span class="case-tool-tag">Search Console</span><span class="case-tool-tag">GA4</span><span class="case-tool-tag">GTM</span><span class="case-tool-tag">Google Ads</span><span class="case-tool-tag">Meta Ads</span><span class="case-tool-tag">Screaming Frog</span></div>
       </div>
@@ -1197,6 +1346,43 @@
       <button type="button" class="cert-modal-close" onclick="closeCertModal()" aria-label="Close certificate preview">×</button>
     </div>
     <img src="assets/images/sscbs-du-certificate.jpg" alt="Shaheed Sukhdev College of Business Studies, University of Delhi Digital Marketing Certificate awarded to Prabhat Puri" />
+  </div>
+</div>
+
+<!-- INTERACTIVE LLMS.TXT & JSON-LD SCHEMA INSPECTOR MODAL -->
+<div class="inspector-modal" id="schemaInspectorModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="inspectorModalTitle" onclick="if(event.target===this) closeSchemaInspector();">
+  <div class="inspector-modal-inner">
+    <div class="inspector-head">
+      <div>
+        <div style="display:flex;align-items:center;gap:0.55rem;flex-wrap:wrap;margin-bottom:0.25rem;">
+          <span class="live-pill-mini"><span class="emerald-pulse-dot"></span>Live Verification</span>
+          <span class="mono" style="font-size:0.72rem;color:var(--ink-muted);" id="inspectorSourceMeta">Reading live DOM &amp; root feed</span>
+        </div>
+        <h3 id="inspectorModalTitle" class="display" style="font-size:1.35rem;">Structured Data &amp; AI Crawler Inspector</h3>
+      </div>
+      <button type="button" class="cert-modal-close" onclick="closeSchemaInspector()" aria-label="Close structured data inspector">×</button>
+    </div>
+
+    <div class="inspector-toolbar">
+      <div class="inspector-tabs" role="tablist" aria-label="Structured data views">
+        <button type="button" class="inspector-tab active" data-inspector-tab="llms" onclick="switchInspectorTab('llms')">llms.txt (AI Index)</button>
+        <button type="button" class="inspector-tab" data-inspector-tab="jsonld" onclick="switchInspectorTab('jsonld')">JSON-LD @graph</button>
+      </div>
+      <div class="inspector-actions">
+        <button type="button" class="btn btn-outline btn-sm" onclick="copyInspectorSnippet()">Copy Snippet</button>
+        <a class="btn btn-outline btn-sm" id="inspectorRawLink" href="llms.txt" target="_blank" rel="noopener noreferrer">Open Raw File ↗</a>
+      </div>
+    </div>
+
+    <div class="inspector-node-filters" id="inspectorNodeFilters" hidden></div>
+
+    <div class="inspector-code-wrap">
+      <div class="inspector-code-meta">
+        <span class="mono" id="inspectorFilePath">GET /llms.txt</span>
+        <span class="mono" id="inspectorStats">-- lines · -- bytes</span>
+      </div>
+      <pre class="inspector-pre mono" id="inspectorCodeOutput">Loading structured data...</pre>
+    </div>
   </div>
 </div>
 

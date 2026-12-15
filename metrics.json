@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "version": "1.0.0",
+  "pipeline": {
+    "source": "GSC + PageSpeed Insights + GA4 + CRM Pipeline",
+    "updateChannel": "ci-cd-or-webhook",
+    "lastAuditSync": "2026-12-16T00:15:00+05:30",
+    "syncStatus": "Live",
+    "llmsTxtStatus": "Active",
+    "indexingEngineStatus": "Operational",
+    "schemaGraphNodes": 6
+  },
+  "hero": {
+    "locationBadge": "Delhi · Global",
+    "metrics": [
+      { "key": "seoEntities", "group": "seo", "label": "Technical SEO & Entities", "value": "Schema @graph" },
+      { "key": "aiReadiness", "group": "seo", "label": "AI Search Readiness", "value": "llms.txt + FAQ" },
+      { "key": "paidSearch", "group": "ads", "label": "Google Search & PMax", "value": "GTM Tracked" },
+      { "key": "paidSocial", "group": "ads", "label": "Meta & Landing CRO", "value": "Lead Funnels" },
+      { "key": "caseStudy", "group": "seo", "label": "Featured Case Study", "value": "FWH (.in) →" }
+    ],
+    "sparklinePoints": [18, 24, 29, 41, 56, 68, 84, 96]
+  },
+  "seo": {
+    "sourceNote": "Google Search Console & GA4 Sprint Telemetry (FWH 8-Month Benchmark)",
+    "before": {
+      "label": "Baseline (Month 0)",
+      "organicSessionsDelta": { "value": 0, "prefix": "", "suffix": "%", "display": "Baseline" },
+      "pageOneKeywords": { "value": 4, "prefix": "", "suffix": "" },
+      "indexedLandingHubs": { "value": 12, "prefix": "", "suffix": "" },
+      "crawlErrorsResolved": { "value": 140, "prefix": "", "suffix": " issues" },
+      "chartLabel": "Pre-Optimization Organic Trajectory",
+      "chartDelta": "Flat Visibility",
+      "series": [14, 15, 13, 16, 15, 14, 16, 15],
+      "xLabels": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8"]
+    },
+    "after": {
+      "label": "Post-Optimization (Month 8)",
+      "organicSessionsDelta": { "value": 214, "prefix": "+", "suffix": "%" },
+      "pageOneKeywords": { "value": 47, "prefix": "", "suffix": "" },
+      "indexedLandingHubs": { "value": 38, "prefix": "", "suffix": "" },
+      "crawlErrorsResolved": { "value": 0, "prefix": "", "suffix": " leaks" },
+      "chartLabel": "GSC & GA4 Organic Growth Curve",
+      "chartDelta": "+214% Sessions · 47 Page-1",
+      "series": [16, 22, 31, 43, 58, 72, 86, 98],
+      "xLabels": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8"]
+    }
+  },
+  "pagespeed": {
+    "sourceNote": "PageSpeed Insights (Lighthouse Mobile & Desktop Core Web Vitals)",
+    "before": {
+      "label": "Unoptimized CMS Baseline",
+      "mobileScore": 54,
+      "desktopScore": 71,
+      "lcp": { "value": 4.2, "decimals": 1, "suffix": "s", "status": "Poor" },
+      "inp": { "value": 310, "decimals": 0, "suffix": "ms", "status": "Needs Work" },
+      "cls": { "value": 0.24, "decimals": 2, "suffix": "", "status": "Needs Work" },
+      "ttfb": { "value": 920, "decimals": 0, "suffix": "ms", "status": "Slow" }
+    },
+    "after": {
+      "label": "Post-Optimization (Target 95+)",
+      "mobileScore": 97,
+      "desktopScore": 99,
+      "lcp": { "value": 1.3, "decimals": 1, "suffix": "s", "status": "Good" },
+      "inp": { "value": 48, "decimals": 0, "suffix": "ms", "status": "Good" },
+      "cls": { "value": 0.01, "decimals": 2, "suffix": "", "status": "Good" },
+      "ttfb": { "value": 180, "decimals": 0, "suffix": "ms", "status": "Fast" }
+    }
+  },
+  "aio": {
+    "before": [
+      { "label": "Schema.org @graph (Person + Service + FAQ)", "badge": "Missing", "ok": false },
+      { "label": "llms.txt & AI Crawler Permissions", "badge": "Blocked / None", "ok": false },
+      { "label": "Entity-Rich Answer Blocks", "badge": "Thin Copy", "ok": false }
+    ],
+    "after": [
+      { "label": "Schema.org @graph (Person + Service + FAQ)", "badge": "Verified", "ok": true },
+      { "label": "llms.txt & AI Crawler Permissions", "badge": "Indexed", "ok": true },
+      { "label": "Entity-Rich Answer Blocks", "badge": "Eligible", "ok": true }
+    ]
+  },
+  "paidAds": {
+    "sourceNote": "Fantasy World Holidays (.in) 90-Day Sprint — Google Ads + CRM & Meta Ads Manager + GTM",
+    "before": {
+      "roas": { "value": 1.8, "decimals": 1, "prefix": "", "suffix": "×" },
+      "cpl": { "value": 420, "decimals": 0, "prefix": "₹", "suffix": "" },
+      "cvr": { "value": 2.1, "decimals": 1, "prefix": "", "suffix": "%" },
+      "qualifiedShare": { "value": 0, "display": "Low" },
+      "cplBars": [420, 415, 405, 420]
+    },
+    "after": {
+      "roas": { "value": 4.2, "decimals": 1, "prefix": "", "suffix": "×" },
+      "cpl": { "value": 244, "decimals": 0, "prefix": "₹", "suffix": "" },
+      "cvr": { "value": 2.9, "decimals": 1, "prefix": "", "suffix": "%" },
+      "qualifiedShare": { "value": 55, "decimals": 0, "prefix": "+", "suffix": "%" },
+      "cplBars": [420, 340, 285, 244]
+    }
+  },
+  "roiEstimator": {
+    "defaultSpend": 100000,
+    "defaultCpl": 420,
+    "cplReductionBenchmark": 0.35
+  },
+  "caseStudyFwh": {
+    "organicSessions": { "value": 214, "prefix": "+", "suffix": "%" },
+    "pageOneKeywords": { "value": 47, "prefix": "", "suffix": "" },
+    "googleAdsRoas": { "value": 4.2, "decimals": 1, "prefix": "", "suffix": "×" },
+    "metaCplReduction": { "value": 42, "prefix": "↓", "suffix": "%" },
+    "lpCvrLift": { "value": 38, "prefix": "↑", "suffix": "%" },
+    "cplBars": [
+      { "label": "W1", "value": 420, "display": "₹420" },
+      { "label": "W4", "value": 340, "display": "₹340" },
+      { "label": "W8", "value": 285, "display": "₹285" },
+      { "label": "W12", "value": 244, "display": "₹244" }
+    ],
+    "organicSeries": [16, 22, 31, 43, 58, 72, 86, 98]
+  },
+  "aiScenarios": {
+    "travel": {
+      "input": "\"Need a 5N/6D Kashmir honeymoon package from Delhi in May, budget ~₹65K.\"",
+      "intent": "High-Intent Honeymoon Lead · May Departure · Ex-Delhi",
+      "action": "Matched 3 Kashmir itineraries, captured dates & routed summary to WhatsApp CRM in 1.4s.",
+      "score": 94,
+      "route": "WhatsApp Priority Queue"
+    },
+    "ads": {
+      "input": "\"Our Meta CPL jumped to ₹450 and Google Search clicks aren't converting.\"",
+      "intent": "Paid Media & CRO Audit · High Urgency",
+      "action": "Flagged broad-match waste, proposed 3-tier remarketing + dedicated LP CRO sprint.",
+      "score": 91,
+      "route": "Discovery Call Slot"
+    },
+    "seo": {
+      "input": "\"Competitors show up in ChatGPT & Google AI Overviews, but our site doesn't.\"",
+      "intent": "AIO / GEO + Technical Schema Overhaul",
+      "action": "Audited entity gaps, queued JSON-LD @graph, llms.txt & pillar cluster roadmap.",
+      "score": 89,
+      "route": "AIO/GEO Audit Pipeline"
+    }
+  }
+}
