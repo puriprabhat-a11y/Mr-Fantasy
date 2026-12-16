@@ -158,9 +158,9 @@ const FALLBACK_METRICS = {
   hero: {
     locationBadge: 'Delhi · Global',
     metrics: [
-      { key: 'seoEntities', group: 'seo', label: 'Technical SEO & Entities', value: 'Schema @graph' },
-      { key: 'aiReadiness', group: 'seo', label: 'AI Search Readiness', value: 'llms.txt + FAQ' },
-      { key: 'paidSearch', group: 'ads', label: 'Google Search & PMax', value: 'GTM Tracked' },
+      { key: 'seoEntities', group: 'seo', label: 'Technical SEO & Authority', value: 'Search Ready' },
+      { key: 'aiReadiness', group: 'seo', label: 'AI Search Visibility', value: 'AIO / GEO' },
+      { key: 'paidSearch', group: 'ads', label: 'Google Search & PMax', value: 'ROI Tracked' },
       { key: 'paidSocial', group: 'ads', label: 'Meta & Landing CRO', value: 'Lead Funnels' },
       { key: 'caseStudy', group: 'seo', label: 'Featured Case Study', value: 'FWH (.in) →' }
     ]
@@ -213,14 +213,14 @@ const FALLBACK_METRICS = {
   },
   aio: {
     before: [
-      { label: 'Schema.org @graph (Person + Service + FAQ)', badge: 'Missing', ok: false },
-      { label: 'llms.txt & AI Crawler Permissions', badge: 'Blocked / None', ok: false },
-      { label: 'Entity-Rich Answer Blocks', badge: 'Thin Copy', ok: false }
+      { label: 'Brand Entity Clarity & Trust Signals', badge: 'Unstructured', ok: false },
+      { label: 'AI Search Discovery Readiness', badge: 'Limited', ok: false },
+      { label: 'Decision-Stage Answer Authority', badge: 'Thin Copy', ok: false }
     ],
     after: [
-      { label: 'Schema.org @graph (Person + Service + FAQ)', badge: 'Verified', ok: true },
-      { label: 'llms.txt & AI Crawler Permissions', badge: 'Indexed', ok: true },
-      { label: 'Entity-Rich Answer Blocks', badge: 'Eligible', ok: true }
+      { label: 'Brand Entity Clarity & Trust Signals', badge: 'Verified', ok: true },
+      { label: 'AI Search Discovery Readiness', badge: 'Indexed', ok: true },
+      { label: 'Decision-Stage Answer Authority', badge: 'Eligible', ok: true }
     ]
   },
   paidAds: {
@@ -253,21 +253,21 @@ const FALLBACK_METRICS = {
     travel: {
       input: '"Need a 5N/6D Kashmir honeymoon package from Delhi in May, budget ~₹65K."',
       intent: 'High-Intent Honeymoon Lead · May Departure · Ex-Delhi',
-      action: 'Matched 3 Kashmir itineraries, captured dates & routed summary to WhatsApp CRM in 1.4s.',
+      action: 'Qualified budget & dates, prioritized lead readiness, and delivered clean brief to sales desk.',
       score: 94,
       route: 'WhatsApp Priority Queue'
     },
     ads: {
       input: '"Our Meta CPL jumped to ₹450 and Google Search clicks aren\'t converting."',
       intent: 'Paid Media & CRO Audit · High Urgency',
-      action: 'Flagged broad-match waste, proposed 3-tier remarketing + dedicated LP CRO sprint.',
+      action: 'Isolated wasted spend pockets and scoped funnel + landing page conversion restructure.',
       score: 91,
       route: 'Discovery Call Slot'
     },
     seo: {
       input: '"Competitors show up in ChatGPT & Google AI Overviews, but our site doesn\'t."',
-      intent: 'AIO / GEO + Technical Schema Overhaul',
-      action: 'Audited entity gaps, queued JSON-LD @graph, llms.txt & pillar cluster roadmap.',
+      intent: 'AIO / GEO + Brand Authority Overhaul',
+      action: 'Audited AI visibility gaps and mapped priority authority + search structure upgrades.',
       score: 89,
       route: 'AIO/GEO Audit Pipeline'
     }
@@ -902,175 +902,10 @@ function closeCertModal() {
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape') {
     closeCertModal();
-    closeSchemaInspector();
   }
 });
 
-// INTERACTIVE LLMS.TXT & JSON-LD SCHEMA INSPECTOR
-const inspectorState = {
-  tab: 'llms',
-  nodeFilter: 'all',
-  llmsText: '',
-  jsonLdDoc: null,
-  rawText: ''
-};
-
-function escapeHtml(str) {
-  return String(str)
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;');
-}
-
-function highlightJson(obj) {
-  const json = JSON.stringify(obj, null, 2);
-  return escapeHtml(json).replace(
-    /("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g,
-    (match) => {
-      let cls = 'tok-num';
-      if (/^"/.test(match)) {
-        cls = /:$/.test(match) ? 'tok-key' : 'tok-str';
-      } else if (/true|false|null/.test(match)) {
-        cls = 'tok-bool';
-      }
-      return `<span class="${cls}">${match}</span>`;
-    }
-  );
-}
-
-function highlightLlmsMarkdown(text) {
-  return escapeHtml(text)
-    .replace(/^(#{1,3}\s.+)$/gm, '<span class="tok-heading">$1</span>')
-    .replace(/(https?:\/\/[^\s)]+)/g, '<span class="tok-url">$1</span>');
-}
-
-function readLiveJsonLdFromDom() {
-  const scripts = Array.from(document.querySelectorAll('script[type="application/ld+json"]'));
-  for (const s of scripts) {
-    try {
-      const parsed = JSON.parse(s.textContent);
-      if (parsed) return parsed;
-    } catch {
-      // Ignore malformed JSON-LD script blocks
-    }
-  }
-  return null;
-}
-
-async function fetchLiveLlmsTxt() {
-  if (inspectorState.llmsText) return inspectorState.llmsText;
-  const llmsUrl = resolveRootAsset('llms.txt');
-  try {
-    const res = await fetch(llmsUrl, { cache: 'no-store' });
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const text = await res.text();
-    inspectorState.llmsText = text.trim();
-  } catch {
-    inspectorState.llmsText = [
-      '# Prabhat Puri — Full Stack Digital Marketer, Growth Architect & Autonomous System Orchestrator',
-      '',
-      '> Live fetch of /llms.txt requires HTTP(S) origin; showing fallback snapshot.',
-      '- Canonical: https://puriprabhat-a11y.github.io/Mr-Fantasy/llms.txt',
-      '- AI Crawlers Allowed: OAI-SearchBot, GPTBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended',
-      '- Core Entities: Person (#person), ProfessionalService (#service), TravelAgency (#fwh), FAQPage (#faq)'
-    ].join('\n');
-  }
-  return inspectorState.llmsText;
-}
-
-function renderInspectorContent() {
-  const outputEl = document.getElementById('inspectorCodeOutput');
-  const pathEl = document.getElementById('inspectorFilePath');
-  const statsEl = document.getElementById('inspectorStats');
-  const filtersEl = document.getElementById('inspectorNodeFilters');
-  const rawLink = document.getElementById('inspectorRawLink');
-  if (!outputEl) return;
-
-  if (inspectorState.tab === 'llms') {
-    if (filtersEl) filtersEl.hidden = true;
-    const text = inspectorState.llmsText || 'Loading llms.txt...';
-    inspectorState.rawText = text;
-    if (pathEl) pathEl.textContent = 'GET /llms.txt · AI Crawler Knowledge Map';
-    if (statsEl) statsEl.textContent = `${text.split('\n').length} lines · ${text.length.toLocaleString('en-IN')} chars`;
-    if (rawLink) {
-      rawLink.href = resolveRootAsset('llms.txt');
-      rawLink.style.display = '';
-    }
-    outputEl.innerHTML = highlightLlmsMarkdown(text);
-    return;
-  }
-
-  const doc = inspectorState.jsonLdDoc || readLiveJsonLdFromDom();
-  inspectorState.jsonLdDoc = doc;
-  const graph = Array.isArray(doc?.['@graph']) ? doc['@graph'] : [];
-
-  if (filtersEl) {
-    filtersEl.hidden = graph.length === 0;
-    const types = ['all', ...graph.map(node => node['@type']).filter(Boolean)];
-    filtersEl.innerHTML = types.map(type => {
-      const label = type === 'all' ? `Full @graph (${graph.length})` : type;
-      const active = inspectorState.nodeFilter === type ? 'active' : '';
-      return `<button type="button" class="inspector-filter-pill ${active}" onclick="setInspectorNodeFilter('${type}')">${label}</button>`;
-    }).join('');
-  }
-
-  let payload = doc || { note: 'No JSON-LD script detected on this page.' };
-  if (inspectorState.nodeFilter !== 'all' && graph.length) {
-    const matched = graph.find(n => n['@type'] === inspectorState.nodeFilter);
-    if (matched) payload = { '@context': doc['@context'] || 'https://schema.org', ...matched };
-  }
-
-  const formatted = JSON.stringify(payload, null, 2);
-  inspectorState.rawText = formatted;
-  if (pathEl) pathEl.textContent = `DOM <script type="application/ld+json"> · ${inspectorState.nodeFilter === 'all' ? 'Full @graph' : inspectorState.nodeFilter}`;
-  if (statsEl) statsEl.textContent = `${formatted.split('\n').length} lines · ${graph.length} @graph entities`;
-  if (rawLink) rawLink.style.display = 'none';
-  outputEl.innerHTML = highlightJson(payload);
-}
-
-function setInspectorNodeFilter(type) {
-  inspectorState.nodeFilter = type;
-  renderInspectorContent();
-}
-
-async function switchInspectorTab(tab) {
-  inspectorState.tab = tab === 'jsonld' ? 'jsonld' : 'llms';
-  document.querySelectorAll('.inspector-tab').forEach(btn => {
-    btn.classList.toggle('active', btn.dataset.inspectorTab === inspectorState.tab);
-  });
-  if (inspectorState.tab === 'llms' && !inspectorState.llmsText) {
-    await fetchLiveLlmsTxt();
-  }
-  renderInspectorContent();
-}
-
-async function openSchemaInspector(defaultTab = 'llms') {
-  const modal = document.getElementById('schemaInspectorModal');
-  if (!modal) return;
-  modal.classList.add('open');
-  modal.setAttribute('aria-hidden', 'false');
-  document.body.classList.add('nav-open');
-  inspectorState.nodeFilter = 'all';
-  await switchInspectorTab(defaultTab);
-}
-
-function closeSchemaInspector() {
-  const modal = document.getElementById('schemaInspectorModal');
-  if (!modal) return;
-  modal.classList.remove('open');
-  modal.setAttribute('aria-hidden', 'true');
-  document.body.classList.remove('nav-open');
-}
-
-async function copyInspectorSnippet() {
-  if (!inspectorState.rawText) return;
-  try {
-    await navigator.clipboard.writeText(inspectorState.rawText);
-    showToast('Structured data snippet copied to clipboard');
-  } catch {
-    showToast('Unable to copy automatically — select text to copy');
-  }
-}
+// STRUCTURED DATA INSPECTOR REMOVED (PROPRIETARY WORKFLOWS KEPT PRIVATE)
 
 function hydrateAllDashboards(animateVisible = false) {
   renderLiveStatusBadges();

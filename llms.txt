@@ -1,23 +1,23 @@
 # Prabhat Puri — Full Stack Digital Marketer, Growth Architect & Autonomous System Orchestrator
 
-> Prabhat Puri is a Delhi-based Full Stack Digital Marketer, Growth Architect, and Autonomous System Orchestrator (certified by Shaheed Sukhdev College of Business Studies, University of Delhi) with 6+ years of hands-on experience. He partners with agencies and business owners across India and globally to build brands through technical SEO, AIO/GEO, Google Ads, Meta Ads, CRO, and AI workflow automation.
+> Prabhat Puri is a Delhi-based Full Stack Digital Marketer, Growth Architect, and Autonomous System Orchestrator (certified by Shaheed Sukhdev College of Business Studies, University of Delhi) with 6+ years of hands-on experience. He partners with agencies and business owners across India and globally to build brands through technical SEO, AI search optimization (AIO/GEO), Google Ads, Meta Ads, CRO, and proprietary lead-automation systems.
 
 ## Core Services & Money Pages
-- [Full-Stack Brand Growth for Owners & Agencies](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/brand-growth-for-owners-agencies.html): White-label and founder-direct growth architecture connecting SEO, AIO/GEO, paid ads, and CRO (Local ₹15K–₹30K/mo, SMB ₹35K–₹75K/mo, National ₹80K+/mo).
-- [Google Ads, Meta/Facebook Ads & CRO Consultant India](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/performance-marketing-cro-india.html): Lead-gen & Shopify/Facebook ad funnels paired with landing page CRO and GTM conversion tracking.
+- [Full-Stack Brand Growth for Owners & Agencies](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/brand-growth-for-owners-agencies.html): White-label and founder-direct growth partnerships uniting organic search, AI visibility, paid acquisition, and CRO (Local ₹15K–₹30K/mo, SMB ₹35K–₹75K/mo, National ₹80K+/mo).
+- [Google Ads, Meta/Facebook Ads & CRO Consultant India](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/performance-marketing-cro-india.html): High-intent search and social lead-generation funnels paired with conversion-focused landing pages and verified revenue attribution.
 - [Pan-India SEO & Performance Marketing Across Top 10 Metros](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/pan-india-seo-performance-marketing.html): Senior remote execution across New Delhi (NCR), Mumbai, Bengaluru, Hyderabad, Pune, Ahmedabad, Jaipur, Chandigarh, Chennai, and Kochi.
-- [AIO & GEO Consulting](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/aio-geo-consultant.html): Entity architecture, Schema.org `@graph`, `llms.txt`, and `OAI-SearchBot` readiness to improve citation eligibility in Google AI Overviews, ChatGPT, Gemini, and Perplexity (no ranking guarantees).
-- [Travel Agency & Hotel SEO Marketing](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/travel-agency-marketing.html): Destination SEO, direct-booking hotel SEO, Google Search & Meta Ads funnels for tour operators and hospitality brands.
-- [Delhi-NCR Growth Consultant](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/delhi-ncr-growth-consultant.html): Local SEO, Google Business Profile optimization, and presence-only geo-targeted ads across New Delhi, Gurugram, and Noida.
-- [International & Delhi Inbound Growth](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/international-delhi-inbound-growth.html): English-only Luxury E-E-A-T landmark coverage, Schema.org `@graph` architecture, and presence-targeted Google/Meta Ads bridging New Delhi luxury operators with affluent international travelers and global remote clients (UAE, UK, US, Singapore).
-- [AI Inquiry Agents & WhatsApp Lead Automation](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/ai-inquiry-agents.html): Structured AI lead qualification, intent scoring, and human-approved WhatsApp/CRM routing workflows.
+- [AIO & GEO Consulting](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/aio-geo-consultant.html): Brand-authority and entity positioning to improve citation eligibility across Google AI Overviews, ChatGPT, Gemini, and Perplexity (no ranking guarantees).
+- [Travel & Hospitality SEO Marketing](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/travel-agency-marketing.html): Destination SEO, direct-booking growth, and qualified inquiry funnels for travel planners, tour operators, and hospitality brands.
+- [Delhi-NCR Growth Consultant](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/delhi-ncr-growth-consultant.html): Local search visibility, Google Business Profile growth, and qualified lead acquisition across New Delhi, Gurugram, and Noida.
+- [International & Delhi Inbound Growth](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/international-delhi-inbound-growth.html): English-only authority positioning and inbound demand capture bridging New Delhi premium brands with affluent international buyers across UAE, UK, US, and Singapore.
+- [AI Inquiry Agents & WhatsApp Lead Automation](https://puriprabhat-a11y.github.io/Mr-Fantasy/services/ai-inquiry-agents.html): Managed AI inquiry qualification and human-approved CRM/WhatsApp handoff workflows built to reduce response time and lift lead quality.
 
 ## Featured Case Study
-- [Fantasy World Holidays (.in)](https://puriprabhat-a11y.github.io/Mr-Fantasy/case-studies/fantasy-world-holidays.html): Independent offline travel agency (`https://fantasyworldholidays.in`, est. 2000, Joomla CMS) and Prabhat Puri's first external client engagement—digital visibility, keyword structure, technical cleanup, and paid lead funnels built from zero. Campaign metrics by source: +214% organic sessions (GA4, 8-month sprint), 47 Page-1 keywords (GSC), 4.2x Google Ads ROAS (Google Ads + CRM offline booking reconciliation, 90-day sprint), and 42% lower Meta CPL (INR 420 to INR 244, Meta Ads Manager + GTM).
+- [Fantasy World Holidays (.in)](https://puriprabhat-a11y.github.io/Mr-Fantasy/case-studies/fantasy-world-holidays.html): Established offline travel brand (`https://fantasyworldholidays.in`, est. 2000) and Prabhat Puri's first external client engagement—digital visibility, organic search foundations, technical cleanup, and paid lead funnels built from zero. Measured outcomes: +214% organic sessions (GA4, 8-month sprint), 47 Page-1 keywords (GSC), 4.2x Google Ads ROAS (Google Ads + CRM offline booking reconciliation, 90-day sprint), and 42% lower Meta CPL (INR 420 to INR 244, Meta Ads Manager + GTM).
 
 ## Service Areas
 - **Tier 1 (Local NCR):** New Delhi (West Delhi: Vikaspuri, Janakpuri, Dwarka, Paschim Vihar; South Delhi: Saket, Greater Kailash, Vasant Kunj; Central, North & East Delhi), Gurugram, Noida, Faridabad
-- **Tier 2 (Pan-India Top 10 Hubs):** New Delhi (NCR), Mumbai, Bengaluru, Hyderabad, Pune, Ahmedabad, Jaipur, Chandigarh, Chennai, Kochi
+- **Tier 2 (Pan-India Commercial Hubs):** Mumbai, Bengaluru, Hyderabad, Pune, Ahmedabad, Jaipur, Chandigarh, Chennai, Kochi
 - **Tier 3 (Global Remote):** UAE (Dubai), United Kingdom, United States, Singapore
 
 ## Pages & Links
@@ -25,10 +25,11 @@
 - [About & Case Study](https://puriprabhat-a11y.github.io/Mr-Fantasy/#about)
 - [Services & Pricing](https://puriprabhat-a11y.github.io/Mr-Fantasy/#services)
 - [FAQ & Contact](https://puriprabhat-a11y.github.io/Mr-Fantasy/#contact)
-- [Blog](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/)
-- [GEO (Generative Engine Optimization) Guide](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/geo-generative-engine-optimization-guide.html)
-- [Geo-Targeting Playbook: Local SEO, Google Ads & Meta Ads](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/geo-targeting-local-seo-paid-ads-playbook.html)
+- [Insights & Strategy Notes](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/)
+- [GEO (Generative Engine Optimization) Overview](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/geo-generative-engine-optimization-guide.html)
+- [Geo-Targeting for High-Intent Leads](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/geo-targeting-local-seo-paid-ads-playbook.html)
 - [Gen AI vs Agentic AI for Performance Marketers](https://puriprabhat-a11y.github.io/Mr-Fantasy/blog/gen-ai-vs-agentic-ai.html)
+- [XML Sitemap](https://puriprabhat-a11y.github.io/Mr-Fantasy/sitemap.xml)
 - [LinkedIn](https://www.linkedin.com/in/prabhat-puri-38169168/)
 - [GitHub](https://github.com/puriprabhat-a11y)
 

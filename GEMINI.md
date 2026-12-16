@@ -17,3 +17,4 @@
   2. **AI inquiry workflow prototypes** and WhatsApp/CRM routing systems (label clearly as prototypes unless live and verified).
   3. **Client-acquisition SEO & geo-targeting** across Tier-1 (Delhi-NCR: New Delhi, Gurugram, Noida), Tier-2 (Pan-India travel & startup hubs), and Tier-3 (UAE, UK, US, Singapore).
   4. High-conversion portfolio and brand assets inside `D:\Portfolio\Mr-Fantasy` (dark-first Landio aesthetic, clean performance, Schema.org `@graph`, and `llms.txt`).
+  5. **Trade-Secret & IP Protection Rule (Mandatory):** Never expose *how* the business or growth systems are executed under the hood on public pages or `llms.txt`—no step-by-step DIY recipes, ad-platform settings hacks, crawler/schema tutorials, internal workflow field specs, or raw config inspectors. Show problems solved, verified outcomes, and deliverables only; reserve execution methods for paid engagements.

@@ -13,9 +13,9 @@
   "hero": {
     "locationBadge": "Delhi · Global",
     "metrics": [
-      { "key": "seoEntities", "group": "seo", "label": "Technical SEO & Entities", "value": "Schema @graph" },
-      { "key": "aiReadiness", "group": "seo", "label": "AI Search Readiness", "value": "llms.txt + FAQ" },
-      { "key": "paidSearch", "group": "ads", "label": "Google Search & PMax", "value": "GTM Tracked" },
+      { "key": "seoEntities", "group": "seo", "label": "Technical SEO & Authority", "value": "Search Ready" },
+      { "key": "aiReadiness", "group": "seo", "label": "AI Search Visibility", "value": "AIO / GEO" },
+      { "key": "paidSearch", "group": "ads", "label": "Google Search & PMax", "value": "ROI Tracked" },
       { "key": "paidSocial", "group": "ads", "label": "Meta & Landing CRO", "value": "Lead Funnels" },
       { "key": "caseStudy", "group": "seo", "label": "Featured Case Study", "value": "FWH (.in) →" }
     ],
@@ -69,14 +69,14 @@
   },
   "aio": {
     "before": [
-      { "label": "Schema.org @graph (Person + Service + FAQ)", "badge": "Missing", "ok": false },
-      { "label": "llms.txt & AI Crawler Permissions", "badge": "Blocked / None", "ok": false },
-      { "label": "Entity-Rich Answer Blocks", "badge": "Thin Copy", "ok": false }
+      { "label": "Brand Entity Clarity & Trust Signals", "badge": "Unstructured", "ok": false },
+      { "label": "AI Search Discovery Readiness", "badge": "Limited", "ok": false },
+      { "label": "Decision-Stage Answer Authority", "badge": "Thin Copy", "ok": false }
     ],
     "after": [
-      { "label": "Schema.org @graph (Person + Service + FAQ)", "badge": "Verified", "ok": true },
-      { "label": "llms.txt & AI Crawler Permissions", "badge": "Indexed", "ok": true },
-      { "label": "Entity-Rich Answer Blocks", "badge": "Eligible", "ok": true }
+      { "label": "Brand Entity Clarity & Trust Signals", "badge": "Verified", "ok": true },
+      { "label": "AI Search Discovery Readiness", "badge": "Indexed", "ok": true },
+      { "label": "Decision-Stage Answer Authority", "badge": "Eligible", "ok": true }
     ]
   },
   "paidAds": {
@@ -119,21 +119,21 @@
     "travel": {
       "input": "\"Need a 5N/6D Kashmir honeymoon package from Delhi in May, budget ~₹65K.\"",
       "intent": "High-Intent Honeymoon Lead · May Departure · Ex-Delhi",
-      "action": "Matched 3 Kashmir itineraries, captured dates & routed summary to WhatsApp CRM in 1.4s.",
+      "action": "Qualified budget & dates, prioritized lead readiness, and delivered clean brief to sales desk.",
       "score": 94,
       "route": "WhatsApp Priority Queue"
     },
     "ads": {
       "input": "\"Our Meta CPL jumped to ₹450 and Google Search clicks aren't converting.\"",
       "intent": "Paid Media & CRO Audit · High Urgency",
-      "action": "Flagged broad-match waste, proposed 3-tier remarketing + dedicated LP CRO sprint.",
+      "action": "Isolated wasted spend pockets and scoped funnel + landing page conversion restructure.",
       "score": 91,
       "route": "Discovery Call Slot"
     },
     "seo": {
       "input": "\"Competitors show up in ChatGPT & Google AI Overviews, but our site doesn't.\"",
-      "intent": "AIO / GEO + Technical Schema Overhaul",
-      "action": "Audited entity gaps, queued JSON-LD @graph, llms.txt & pillar cluster roadmap.",
+      "intent": "AIO / GEO + Brand Authority Overhaul",
+      "action": "Audited AI visibility gaps and mapped priority authority + search structure upgrades.",
       "score": 89,
       "route": "AIO/GEO Audit Pipeline"
     }
