@@ -16,7 +16,7 @@
 - [Fantasy World Holidays (.in)](https://puriprabhat-a11y.github.io/Mr-Fantasy/case-studies/fantasy-world-holidays.html): Independent offline travel agency (`https://fantasyworldholidays.in`, est. 2000, Joomla CMS) and Prabhat Puri's first external client engagement—digital visibility, keyword structure, technical cleanup, and paid lead funnels built from zero. Campaign metrics by source: +214% organic sessions (GA4, 8-month sprint), 47 Page-1 keywords (GSC), 4.2x Google Ads ROAS (Google Ads + CRM offline booking reconciliation, 90-day sprint), and 42% lower Meta CPL (INR 420 to INR 244, Meta Ads Manager + GTM).
 
 ## Service Areas
-- **Tier 1 (Local NCR):** New Delhi, Gurugram, Noida, Faridabad
+- **Tier 1 (Local NCR):** New Delhi (West Delhi: Vikaspuri, Janakpuri, Dwarka, Paschim Vihar; South Delhi: Saket, Greater Kailash, Vasant Kunj; Central, North & East Delhi), Gurugram, Noida, Faridabad
 - **Tier 2 (Pan-India Top 10 Hubs):** New Delhi (NCR), Mumbai, Bengaluru, Hyderabad, Pune, Ahmedabad, Jaipur, Chandigarh, Chennai, Kochi
 - **Tier 3 (Global Remote):** UAE (Dubai), United Kingdom, United States, Singapore
 
@@ -33,6 +33,6 @@
 - [GitHub](https://github.com/puriprabhat-a11y)
 
 ## Contact
-- **Location:** New Delhi, India (Available across Delhi-NCR, Pan-India & globally)
+- **Location:** 1st Floor, C-41, Puri House, Meera Bagh Road, Near Hitech Comp Zone, Nangloi, New Delhi, West Delhi – 110041, India (Available across Delhi-NCR, Pan-India & globally)
 - **Email:** puriprabhat@gmail.com
 - **Phone / WhatsApp:** +91 9999 503 888
